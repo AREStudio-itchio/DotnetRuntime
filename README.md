@@ -32,7 +32,5 @@ g++ -c cs_runner.cpp
 ar rcs libcs_runner.a cs_runner.o
 ```
 
-# Compile
-``` cmd
-clang++ main.cpp -o main.exe -static -lcs_runner
-```
+# License
+This library it's under the BSL 1.0 (Boost) license, that allows you to distribute any app without keeping the license in the binaries, only in the source code distributions.
