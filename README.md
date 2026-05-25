@@ -1,5 +1,5 @@
 # Introduction
-DotnetRuntime it's not a real Dotnet runtime or a recreation, it's a wrapper to execute C# programs or script without install dotnet using a hided function inside the PS code.
+DotnetRuntime it's not a real Dotnet runtime or a recreation, it's a wrapper to execute C# programs or script without install dotnet using a hidden function inside the PS code.
 
 That allows you to execute any C# script in much Windows PCs without problems, included Windows 10, 11 and some previous versions.
 
